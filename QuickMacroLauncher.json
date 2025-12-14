@@ -1,0 +1,27 @@
+{
+  "Author": "YourName",
+  "Name": "Quick Macro Launcher",
+  "InternalName": "QuickMacroLauncher",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Organize and launch your FFXIV macros by category with search and favorites.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/yourusername/QuickMacroLauncher",
+  "Tags": [
+    "macro",
+    "utility",
+    "ui",
+    "quality-of-life",
+    "organization"
+  ],
+  "CategoryTags": [
+    "UI"
+  ],
+  "DalamudApiLevel": 10,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "LoadPriority": 0,
+  "Punchline": "Quick access to your organized macro library",
+  "AcceptsFeedback": true,
+  "FeedbackMessage": "Report issues on GitHub: https://github.com/yourusername/QuickMacroLauncher/issues",
+  "FeedbackWebhook": ""
+}

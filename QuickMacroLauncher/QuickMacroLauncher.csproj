@@ -1,0 +1,17 @@
+<Project Sdk="Dalamud.NET.Sdk/13.1.0">
+    <PropertyGroup>
+        <Version>1.0.0.0</Version>
+        <Description>Organize and launch FFXIV macros by category</Description>
+        <PackageProjectUrl>https://github.com/yourusername/QuickMacroLauncher</PackageProjectUrl>
+        <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <IsPackable>false</IsPackable>
+        <Authors>YourName</Authors>
+    </PropertyGroup>
+    
+    <!-- Copy icon to output -->
+    <ItemGroup>
+        <None Update="Resources\icon.png">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </None>
+    </ItemGroup>
+</Project>

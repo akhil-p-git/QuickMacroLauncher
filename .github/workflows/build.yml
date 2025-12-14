@@ -1,0 +1,42 @@
+name: Build Plugin
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: Restore dependencies
+      run: dotnet restore QuickMacroLauncher/QuickMacroLauncher/QuickMacroLauncher.csproj
+
+    - name: Build
+      run: dotnet build QuickMacroLauncher/QuickMacroLauncher/QuickMacroLauncher.csproj -c Release --no-restore
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v3
+      with:
+        name: QuickMacroLauncher
+        path: QuickMacroLauncher/QuickMacroLauncher/bin/x64/Release/
+
+    - name: Create Release
+      if: startsWith(github.ref, 'refs/tags/v')
+      uses: softprops/action-gh-release@v1
+      with:
+        files: |
+          QuickMacroLauncher/QuickMacroLauncher/bin/x64/Release/QuickMacroLauncher.dll
+          QuickMacroLauncher/QuickMacroLauncher/QuickMacroLauncher.json
+          QuickMacroLauncher/QuickMacroLauncher/Resources/icon.png
+

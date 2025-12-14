@@ -1,4 +1,30 @@
-.vs/
-obj/
+# Build outputs
 bin/
+obj/
+out/
+
+# IDE
+.vs/
+.vscode/
+.idea/
 *.user
+*.suo
+
+# Claude Code
+.claude/
+
+# Cursor
+.cursor/
+
+# Task management
+.taskmaster/
+
+# Dalamud dev
+dalamud/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
