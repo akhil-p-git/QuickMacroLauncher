@@ -2,6 +2,9 @@
 
 A Dalamud plugin for Final Fantasy XIV that provides an organized, customizable UI panel for browsing, searching, and executing in-game macros by category.
 
+<img width="1666" height="873" alt="image" src="https://github.com/user-attachments/assets/62e8fdf6-db1e-4c5e-9c5b-b50de4415d11" />
+
+
 ## Features
 
 - **Category Organization**: Organize macros into categories like Healing, DPS, Utility, and custom categories
